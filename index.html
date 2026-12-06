@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090d12">
+    <title>LifeSim - Cellular Life Simulator</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <div class="brand">
+                <div class="brand-icon">L</div>
+                <div>
+                    <h1>LifeSim</h1>
+                    <p>Cellular Life Simulator</p>
+                </div>
+            </div>
+            <span class="version">VERSION 1.0</span>
+        </header>
+
+        <main>
+            <section class="dashboard">
+                <div class="stat">
+                    <span>GENERATION</span>
+                    <strong id="generation">0</strong>
+                </div>
+                <div class="stat">
+                    <span>ALIVE CELLS</span>
+                    <strong id="alive">0</strong>
+                </div>
+                <div class="stat">
+                    <span>STATUS</span>
+                    <strong id="status">PAUSED</strong>
+                </div>
+            </section>
+
+            <section class="simulation-panel">
+                <div class="panel-header">
+                    <div>
+                        <h2>Simulation Grid</h2>
+                        <p>Click cells to create life</p>
+                    </div>
+                    <button id="randomBtn" class="secondary">Randomize</button>
+                </div>
+
+                <div class="grid-container">
+                    <canvas id="grid"></canvas>
+                </div>
+
+                <div class="controls">
+                    <button id="startBtn" class="primary">▶ Start</button>
+                    <button id="stepBtn" class="secondary">Step</button>
+                    <button id="clearBtn" class="secondary">Clear</button>
+                </div>
+
+                <div class="speed-control">
+                    <label for="speed">Simulation Speed</label>
+                    <span id="speedValue">5 FPS</span>
+                    <input id="speed" type="range" min="1" max="30" value="5">
+                </div>
+            </section>
+
+            <footer>
+                <span>LifeSim</span>
+                <span>Powered by Cellular Automata</span>
+            </footer>
+        </main>
+    </div>
+
+    <script type="module" src="src/main.js"></script>
+</body>
+</html>
